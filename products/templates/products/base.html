@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Mahsulotlar{% endblock %}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background:#f4f5f7; margin:0; color:#222; }
+    .wrap { max-width: 900px; margin: 30px auto; background:#fff; padding: 24px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+    h1 { margin-top:0; }
+    table { width:100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { padding: 10px; border-bottom: 1px solid #e5e5e5; text-align:left; }
+    th { background:#fafafa; }
+    .btn { display:inline-block; padding: 6px 12px; border-radius: 6px; border:none; text-decoration:none; color:#fff; background:#2563eb; cursor:pointer; font-size:14px; }
+    .btn-green { background:#16a34a; } .btn-red { background:#dc2626; } .btn-gray { background:#6b7280; } .btn-yellow { background:#d97706; }
+    .msg { padding:10px 14px; background:#dcfce7; border-radius:6px; margin-bottom:12px; }
+    form p { margin: 12px 0; } label { display:block; font-weight:600; margin-bottom:4px; }
+    input, textarea { width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; box-sizing:border-box; }
+    .top { display:flex; gap:8px; justify-content:space-between; flex-wrap:wrap; }
+    .search { display:flex; gap:6px; } .search input { width:200px; }
+    .errorlist { color:#dc2626; list-style:none; padding:0; margin:4px 0; }
+    .pagination { margin-top:16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    {% for m in messages %}<div class="msg">{{ m }}</div>{% endfor %}
+    {% block content %}{% endblock %}
+  </div>
+  <h1> Hello </h1>
+
+</body>
+</html>

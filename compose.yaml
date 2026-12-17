@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: todo-django
+    command: python manage.py runserver 0.0.0.0:8008
+    ports:
+      - "8008:8008"
+    volumes:
+      - .:/app

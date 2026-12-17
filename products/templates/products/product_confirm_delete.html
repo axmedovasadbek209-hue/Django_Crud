@@ -1,0 +1,10 @@
+{% extends 'products/base.html' %}
+{% block content %}
+<h1>O'chirishni tasdiqlang</h1>
+<p>"{{ object.name }}" mahsulotini o'chirmoqchimisiz?</p>
+<form method="post">
+  {% csrf_token %}
+  <button class="btn btn-red" type="submit">Ha, o'chirish</button>
+  <a class="btn btn-gray" href="{% url 'product_list' %}">Yo'q</a>
+</form>
+{% endblock %}

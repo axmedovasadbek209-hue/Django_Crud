@@ -1,0 +1,10 @@
+{% extends 'products/base.html' %}
+{% block content %}
+<h1>{% if object %}Mahsulotni tahrirlash{% else %}Yangi mahsulot{% endif %}</h1>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button class="btn btn-green" type="submit">Saqlash</button>
+  <a class="btn btn-gray" href="{% url 'product_list' %}">Bekor qilish</a>
+</form>
+{% endblock %}

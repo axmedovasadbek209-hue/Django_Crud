@@ -1,0 +1,12 @@
+{% extends 'products/base.html' %}
+{% block content %}
+<h1>{{ object.name }}</h1>
+<p><b>Tavsif:</b> {{ object.description|default:"—" }}</p>
+<p><b>Narxi:</b> {{ object.price }}</p>
+<p><b>Miqdori:</b> {{ object.quantity }}</p>
+<p><b>Yaratilgan:</b> {{ object.created_at }}</p>
+<p><b>Yangilangan:</b> {{ object.updated_at }}</p>
+<a class="btn btn-gray" href="{% url 'product_list' %}">Orqaga</a>
+<a class="btn btn-yellow" href="{% url 'product_update' object.pk %}">Tahrirlash</a>
+<a class="btn btn-red" href="{% url 'product_delete' object.pk %}">O'chirish</a>
+{% endblock %}
